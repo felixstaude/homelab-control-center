@@ -1,6 +1,6 @@
 module github.com/felixstaude/homelab-control-center/agents/linux
 
-go 1.24
+go 1.26
 
 // Exactly one third-party dependency, and ADR-011 was amended rather than
 // broken to allow it (see ADR-047).
@@ -25,4 +25,4 @@ go 1.24
 // (see ./vendor), so the source that gets compiled is in this repository, is
 // reviewable in a diff, and does not depend on a module proxy being reachable
 // or honest at build time.
-require github.com/coder/websocket v1.8.15
+require github.com/coder/websocket v1.8.16
